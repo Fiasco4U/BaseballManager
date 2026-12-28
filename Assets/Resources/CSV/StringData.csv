@@ -1,0 +1,446 @@
+KEY,KO
+COMMON_BTN_CONFIRM,확인
+COMMON_BTN_CLOSE,닫기
+COMMON_BTN_BACK,뒤로
+COMMON_TAB_BATTER,타자
+COMMON_TAB_PITCHER,투수
+TEAM_NAME_1,서울 코메츠
+TEAM_NAME_2,부산 웨일스
+TEAM_NAME_3,인천 앵커스
+TEAM_NAME_4,대구 선더스
+TEAM_NAME_5,광주 폭스
+TEAM_NAME_6,대전 호크스
+TEAM_NAME_7,수원 나이츠
+TEAM_NAME_8,창원 샤크스
+TEAM_NAME_9,서울 애로우스
+TEAM_NAME_10,서울 크라운스
+TEAM_SHORT_1,코메츠
+TEAM_SHORT_2,웨일스
+TEAM_SHORT_3,앵커스
+TEAM_SHORT_4,선더스
+TEAM_SHORT_5,폭스
+TEAM_SHORT_6,호크스
+TEAM_SHORT_7,나이츠
+TEAM_SHORT_8,샤크스
+TEAM_SHORT_9,애로우스
+TEAM_SHORT_10,크라운스
+POSITION_NAME_1,투수
+POSITION_NAME_2,포수
+POSITION_NAME_3,1루수
+POSITION_NAME_4,2루수
+POSITION_NAME_5,3루수
+POSITION_NAME_6,유격수
+POSITION_NAME_7,좌익수
+POSITION_NAME_8,중견수
+POSITION_NAME_9,우익수
+POSITION_NAME_10,지명타자
+POSITION_SHORT_1,투
+POSITION_SHORT_2,포
+POSITION_SHORT_3,1루
+POSITION_SHORT_4,2루
+POSITION_SHORT_5,3루
+POSITION_SHORT_6,유
+POSITION_SHORT_7,좌
+POSITION_SHORT_8,중
+POSITION_SHORT_9,우
+POSITION_SHORT_10,지
+TRAINING_NAME_1,타격
+TRAINING_NAME_2,수비·주루
+TRAINING_NAME_3,투구
+TRAINING_NAME_4,휴식
+TRAINING_DESC_1,타자의 컨택·파워·선구가 오를 수 있다. 컨디션 -2
+TRAINING_DESC_2,타자의 수비·주루가 오를 수 있다. 컨디션 -2
+TRAINING_DESC_3,투수의 구위·제구·체력이 오를 수 있다. 컨디션 -2
+TRAINING_DESC_4,훈련을 쉬고 전원 컨디션 +10
+PLAY_NAME_1,삼진
+PLAY_NAME_2,볼넷
+PLAY_NAME_3,안타
+PLAY_NAME_4,2루타
+PLAY_NAME_5,3루타
+PLAY_NAME_6,홈런
+PLAY_NAME_7,땅볼 아웃
+PLAY_NAME_8,뜬공 아웃
+PLAY_NAME_9,병살타
+PLAY_NAME_10,희생플라이
+PLAY_NAME_12,고의사구
+PLAY_NAME_13,희생번트
+PLAY_NAME_14,번트 실패
+PLAY_NAME_18,<color=#FF6B6B>폭투</color>
+PITCH_NAME_1,직구
+PITCH_NAME_2,슬라이더
+PITCH_NAME_3,커브
+PITCH_NAME_4,체인지업
+PITCH_NAME_5,포크
+PITCH_RESULT_1,볼
+PITCH_RESULT_2,스트라이크
+PITCH_RESULT_3,헛스윙
+PITCH_RESULT_4,파울
+PLAY_NAME_15,<color=#7FD1FF>도루 성공</color>
+PLAY_NAME_16,<color=#FF6B6B>도루 실패</color>
+LOBBY_TITLE_NEXT,오늘 경기
+LOBBY_TITLE_END,시즌 결과
+LOBBY_TITLE_POST,포스트시즌
+LOBBY_TITLE_LAST,지난 경기 결과
+LOBBY_TITLE_TRAINING,오늘 훈련
+LOBBY_TXT_SEASON,{0} 시즌 · {1} / {2}일차
+LOBBY_TXT_SEASONEND,{0} 시즌 종료
+LOBBY_TXT_RECORD,{0}승 {1}패 {2}무 · {3}위
+LOBBY_TXT_MATCHUP,{0} <size=24><color=#9AA4B8>(원정)</color></size>  vs  {1} <size=24><color=#9AA4B8>(홈)</color></size>
+LOBBY_TXT_STARTER,<size=24><color=#9AA4B8>우리 선발</color> {0} {1}  <color=#9AA4B8>·  상대 선발</color> {2} {3}</size>
+LOBBY_TXT_END,{0} 우승\n<size=24>우리 팀은 정규 시즌 {1}위\n다음 시즌에는 나이가 한 살 늘고 기록이 초기화됩니다.</size>
+LOBBY_TXT_POST,{0} 포스트시즌
+LOBBY_TXT_SERIES,<size=24><color=#9AA4B8>{0} {1}차전  ·</color>  {2} {3}승  {4} {5}승</size>
+LOBBY_TXT_POSTSCORE,<color=#9AA4B8>{0}</color>  {1}  {2} : {3}  {4}
+LOBBY_TXT_NOTRAINING,정규 시즌이 끝나 훈련이 없다
+LOBBY_TXT_NOLAST,아직 치른 경기가 없습니다
+LOBBY_TXT_SCORE,{0}  {1} : {2}  {3}
+LOBBY_BTN_PLAY,경기 보기
+LOBBY_BTN_SIM,하루 진행
+LOBBY_BTN_SIMDAYS,{0}일 진행
+LOBBY_TXT_SIMRESULT,{0}일 진행 · {1}승 {2}패 {3}무
+LOBBY_BTN_AUTOON,자동 켜짐
+LOBBY_BTN_AUTOOFF,자동 꺼짐
+LOBBY_TXT_AUTO,자동: 오늘은 {0}. 훈련과 휴식을 번갈아 고른다
+TEAMSELECT_TITLE,팀 선택
+TEAMSELECT_TXT_GUIDE,맡을 팀을 고르세요
+TEAMSELECT_TXT_HEADER,<pos=12.8%>팀<pos=63.4%>타격<pos=78.3%>투수<pos=93.2%>수비
+TEAMSELECT_BTN_START,이 팀으로 시작
+LOBBY_BTN_SEASON,다음 시즌 시작
+LOBBY_BTN_ROSTER,선수단
+LOBBY_BTN_LINEUP,라인업
+LOBBY_BTN_STANDING,리그
+LOBBY_BTN_ROTATION,선발
+ROTATION_TITLE,오늘 선발 투수
+ROTATION_TXT_INFO,{0}\n선발 <color=#FFD95A>{1}</color>  <size=24><color=#9AA4B8>{2}</color></size>
+ROTATION_TXT_DAY,<color=#9AA4B8>{0}일차</color>  {1} <size=24>{2}</size>
+ROTATION_TXT_POST,<color=#9AA4B8>포스트시즌</color>  {0} <size=24>{1}</size>
+ROTATION_TXT_MODE_0,자동 선택
+ROTATION_TXT_MODE_1,직접 지정
+ROTATION_TXT_HINT,선발 등판 뒤 {0}일 · 구원 {1}구 이상 뒤 하루는 쉬어야 다시 나온다
+ROTATION_TXT_HOME,홈
+ROTATION_TXT_AWAY,원정
+ROTATION_TXT_PITCHER,{0} <size=24><color=#FFD95A>{3}</color></size>\n<size=24><color=#9AA4B8>{1} · 컨디션 {2} · </color><color=#4CD97B>등판 가능</color></size>
+ROTATION_TXT_REST,<color=#9AA4B8>{0}</color> <size=24><color=#9AA4B8>{3}</color></size>\n<size=24><color=#9AA4B8>{1} · 컨디션 {2} · </color><color=#FF6B6B>휴식 {4}일 남음</color></size>
+ROTATION_TXT_INJURY,<color=#9AA4B8>{0}</color>\n<size=24><color=#FF6B6B>{1} · 부상 {2}일</color></size>
+ROTATION_BTN_AUTO,자동 선택
+ROTATION_TXT_NOSEASON,지금은 선발을 정할 경기가 없다
+NEWS_TXT_SPOT,<color=#7FD1FF>대체 선발</color>\n<size=24><color=#9AA4B8>{0} 대신 {1} 선수가 선발로 나갔다</color></size>
+LOBBY_BTN_RESET,새로 시작
+LOBBY_BTN_RESETCONFIRM,정말 초기화
+LOBBY_TXT_RESET,한 번 더 누르면 리그를 초기화합니다
+SAVE_TXT_FAIL,저장하지 못했습니다
+ROSTER_TITLE,선수단
+ROSTER_BTN_SWAP,1·2군 교체
+ROSTER_BTN_SWAPON,교체 중
+ROSTER_BTN_AUTOON,자동 편성 켜짐
+ROSTER_BTN_AUTOOFF,자동 편성 꺼짐
+ROSTER_TXT_AUTOON,1군·라인업·투수진을 자동으로 다시 짰다
+ROSTER_TXT_AUTOOFF,자동 편성을 껐다. 직접 관리한다
+ROSTER_TXT_SWAP,1군 선수와 2군 선수를 차례로 고른다
+ROSTER_TXT_SWAPLEVEL,1군과 2군에서 한 명씩 골라야 한다
+ROSTER_TXT_SWAPINJURY,부상 중인 선수는 올릴 수 없다
+ROSTER_TXT_SWAPDONE,{0} 2군행 · {1} 1군 등록
+ROSTER_TXT_ENTRY,1군
+ROSTER_TXT_FREE,<color=#FFD95A>무소속</color>
+ROSTER_TXT_ROOKIE,<color=#7FD1FF>신인</color>
+ROSTER_TAB_MARKET,무소속
+ROSTER_TXT_SUMMARY,연봉 {0} / {1}억 · 선수 {2} / {3}명 · 자금 {4}억
+ROSTER_TXT_MARKET,잠재력 {0} · 연봉 {1}억
+MARKET_TXT_FULL,선수단이 가득 찼다. 먼저 방출해야 한다
+MARKET_TXT_CAP,연봉 총액 상한을 넘는다
+MARKET_TXT_SIGN,{0} 영입 · 2군에 등록했다
+MARKET_TXT_RELEASE,{0} 방출
+MARKET_TXT_INJURY,부상 중인 선수는 방출할 수 없다
+DRAFT_TITLE,{0} 신인 드래프트
+DRAFT_TXT_STATUS,{0}라운드 {1}순위 · {2}
+DRAFT_TXT_GUIDE,지난 시즌 성적 역순으로 한 명씩 지명한다.\n지명한 선수는 2군에 들어온다.
+DRAFT_TXT_LOG,{0}. {1} · {2} ({3} {4} / 잠재력 {5})
+DRAFT_TXT_LOGUSER,<color=#FFD95A>{0}. {1} · {2} ({3} {4} / 잠재력 {5})</color>
+DRAFT_TXT_SELECT,지명할 선수를 먼저 고른다
+DRAFT_TXT_END,오프시즌 종료 · {0} 시즌 시작
+DRAFT_BTN_PICK,지명
+DRAFT_BTN_AUTO,자동 지명
+LOBBY_TXT_ROSTERMAX,선수단이 {0}명을 넘는다. 방출해야 한다
+ROSTER_TXT_FARM,<color=#9AA4B8>2군</color>
+ROSTER_TXT_INJURED,<color=#FF6B6B>부상</color>
+NEWS_TITLE,구단 소식
+NEWS_TXT_INJURY,<color=#FF6B6B>{0} 부상</color> · {1}일 결장\n<size=24><color=#9AA4B8>2군으로 내리고 {2} 선수를 올렸다</color></size>
+NEWS_TXT_INJURYSTAY,<color=#FF6B6B>{0} 부상</color> · {1}일 결장\n<size=24><color=#9AA4B8>올릴 2군 선수가 없어 1군에 남았다</color></size>
+NEWS_TXT_RETURN,{0} 부상 회복
+NEWS_TXT_RETURNAUTO,{0} 부상 회복\n<size=24><color=#9AA4B8>1군과 라인업을 자동으로 다시 짰다</color></size>
+NEWS_TXT_INJURYAUTO,<color=#FF6B6B>{0} 부상</color> · {1}일 결장\n<size=24><color=#9AA4B8>1군과 라인업을 자동으로 다시 짰다</color></size>
+NEWS_TXT_RETIRE,{0} 은퇴 · {1}세
+NEWS_TXT_RETURNFARM,{0} 부상 회복\n<size=24><color=#9AA4B8>2군에 있다. 선수단에서 1군으로 올릴 수 있다</color></size>
+PLAYER_TITLE_STAT,능력치
+PLAYER_TITLE_RECORD,{0} 시즌 기록
+PLAYER_TXT_AGE,{0}세 · 컨디션 {1}
+PLAYER_TXT_AGEINJURY,{0}세 · <color=#FF6B6B>부상 {1}일</color>
+PLAYER_TXT_ENTRY,1군
+PLAYER_TXT_FARM,2군
+PLAYER_TXT_FREE,자유계약
+PLAYER_TXT_ROOKIE,신인
+PLAYER_BTN_SIGN,영입
+PLAYER_BTN_RELEASE,방출
+PLAYER_BTN_RELEASECONFIRM,정말 방출
+PLAYER_TXT_INJURY,<color=#FF6B6B>부상 {0}일</color>
+PLAYER_TXT_INFO,{0} · {1}세\n컨디션 {2} · 잠재력 {3}\n{4} · 연봉 {5}억
+PLAYER_TXT_BATSTAT,컨택 {0} 파워 {1} 선구 {2} 주루 {3} 수비 {4}
+PLAYER_TXT_PITCHSTAT,구속 {3} 구위 {0} 제구 {1} 체력 {2} 멘탈 {4}
+PLAYER_TXT_PITCHDETAILSTAT,구속 {5} 구위 {0} 제구 {1} 체력 {2} 멘탈 {4}\n<size=24><color=#9AA4B8>{3}</color></size>
+PLAYER_TXT_BATRECORD,타율 {0} · {1}홈런 · {2}타점
+PLAYER_TXT_PITCHRECORD,{0}승 {1}패 {2}세 · 평균자책 {3}
+PLAYER_TXT_BATDETAIL,{0}경기 {1}타수\n타율 {2} · {3}안타 · {4}홈런\n{5}타점 · {6}득점\n볼넷 {7} · 삼진 {8} · 도루 {9} · 실책 {10}
+PLAYER_TXT_PITCHDETAIL,{0}경기 {1}이닝\n{2}승 {3}패 {4}세\n평균자책 {5}\n탈삼진 {6} · 볼넷 {7} · 피홈런 {8}
+LINEUP_TITLE,라인업
+LINEUP_BTN_AUTO,자동 편성
+LINEUP_BTN_ORDER,모드: 타순 교체
+LINEUP_BTN_POSITION,모드: 수비 교체
+LINEUP_TXT_ORDER,두 칸을 차례로 누르면 타순이 바뀝니다. 벤치 선수와 칸을 누르면 교체됩니다.
+LINEUP_TXT_POSITION,두 칸을 차례로 누르면 두 선수의 수비 위치가 바뀝니다.
+LINEUP_TXT_PITCHER,두 투수를 차례로 누르면 자리가 바뀝니다. 위 5명이 선발 로테이션입니다.
+LINEUP_TXT_DEFENSE,팀 수비 {0}
+LINEUP_TXT_BENCH,벤치
+LINEUP_TXT_FIT,{0}
+LINEUP_TXT_UNFIT,<color=#FF6B6B>{0} (주 {1})</color>
+LINEUP_TXT_STARTER,선발 {0}
+LINEUP_TXT_RELIEF,중간
+LINEUP_TXT_CLOSER,마무리
+STANDING_TITLE,{0} 시즌 리그
+STANDING_TAB_0,순위
+STANDING_TAB_1,타자
+STANDING_TAB_2,투수
+STANDING_TAB_3,가을야구
+LEADER_BAT_0,타율
+LEADER_BAT_1,홈런
+LEADER_BAT_2,타점
+LEADER_BAT_3,안타
+LEADER_PITCH_0,평균자책
+LEADER_PITCH_1,승
+LEADER_PITCH_2,세이브
+LEADER_PITCH_3,탈삼진
+LEADER_TXT_BAT,타율은 규정 타석 이상
+LEADER_TXT_PITCH,평균자책은 규정 이닝 이상
+POST_ROUND_0,와일드카드
+POST_ROUND_1,준플레이오프
+POST_ROUND_2,플레이오프
+POST_ROUND_3,결승 시리즈
+POST_TXT_WAIT,예정
+POST_TXT_PLAY,진행 중
+POST_TXT_DONE,종료
+POST_TXT_TITLE,{0}  <size=24><color=#9AA4B8>{2}승제 · {1}</color></size>
+POST_TXT_SCORE,{0}  {1} : {2}  {3}
+POST_TXT_SEED_0,<size=36><color=#9AA4B8>4위 vs 5위</color></size>
+POST_TXT_SEED_1,<size=36><color=#9AA4B8>3위 vs 와일드카드 승자</color></size>
+POST_TXT_SEED_2,<size=36><color=#9AA4B8>2위 vs 준플레이오프 승자</color></size>
+POST_TXT_SEED_3,<size=36><color=#9AA4B8>1위 vs 플레이오프 승자</color></size>
+POST_TXT_CHAMPION,{0} 우승
+POST_TXT_GUIDE,정규 시즌 상위 5개 팀이 올라간다.\n와일드카드는 4위가 1승을 안고 시작하고 비기면 4위가 올라간다.
+STANDING_TXT_HEADER,순위<pos=22%>팀<pos=64.5%>승 - 패 - 무<pos=90.5%>승률
+STANDING_TXT_RECORD,{0} - {1} - {2}
+MATCH_TXT_TOP,{0}회초
+MATCH_TXT_BOTTOM,{0}회말
+MATCH_TXT_FINISH,경기 종료
+MATCH_TXT_BATTER,<color=#9AA4B8>타석</color> {0}번 {1}\n<size=24><color=#9AA4B8>타율</color> {2} <color=#9AA4B8>·</color> {3}<color=#9AA4B8>홈런</color>\n<color=#9AA4B8>컨택</color> {4} <color=#9AA4B8>파워</color> {5} <color=#9AA4B8>선구</color> {6} <color=#9AA4B8>주루</color> {7}</size>
+MATCH_TXT_PITCHER,<color=#9AA4B8>투수</color> {0}\n<size=24><color=#9AA4B8>구속</color> {1} <color=#9AA4B8>구위</color> {2}\n<color=#9AA4B8>제구</color> {3} <color=#9AA4B8>투구</color> {4}</size>
+MATCH_TXT_LOG,<color=#9AA4B8>{0}</color>  {1}  {2}
+MATCH_TXT_LOGRUN,<color=#9AA4B8>{0}</color>  {1}  <color=#FFD95A>{2} +{3}</color>  <color=#9AA4B8>({4} : {5})</color>
+MATCH_TXT_SWITCH,<size=72><color=#FFD95A>공수교대</color></size>\n{0}  <color=#7FD1FF>{1}</color> 공격
+MATCH_TXT_BASE,주자
+MATCH_TXT_CHANGE,<color=#9AA4B8>{0}</color>  <color=#7FD1FF>투수 교체 → {1}</color>
+MATCH_TXT_PINCH,<color=#9AA4B8>{0}</color>  <color=#7FD1FF>대타 → {1}</color>
+MATCH_TITLE_PINCH,대타 · {0}번 {1} 대신
+MATCH_TITLE_PITCHER,투수 교체 · 지금 {0}
+MATCH_BTN_BUNT,번트\n<size=24>컨택 {0}</size>
+MATCH_BTN_STEAL,도루\n<size=24>{0}</size>
+MATCH_BTN_HITRUN,힛앤런\n<size=24>{0}</size>
+MATCH_TXT_RUNNER,{0} 주루 {1}
+MATCH_TXT_NORUNNER,주자 없음
+MATCH_TXT_RUNNERS,<color=#9AA4B8>주자 주루  {0}</color>
+MATCH_TXT_RUNNERITEM,</color>{0}루 <color=#FFD95A>{1}</color><color=#9AA4B8>
+MATCH_BTN_PINCH,대타\n<size=24>벤치 {0}명</size>
+MATCH_BTN_PITCHER,투수 교체\n<size=24>불펜 {0}명</size>
+MATCH_BTN_WALK,고의사구
+MATCH_BTN_AUTOPITCH_1,교체 자동
+MATCH_BTN_AUTOPITCH_0,교체 수동
+MATCH_TXT_COUNT_0,B
+MATCH_TXT_COUNT_1,S
+MATCH_TXT_COUNT_2,O
+MATCH_BTN_PITCH,다음 공
+MATCH_BTN_SPEED,x{0}
+MATCH_BTN_ZONE_1,<size=24>코스</size>\n스트라이크
+MATCH_BTN_ZONE_0,<size=24>코스</size>\n유인구
+MATCH_BTN_CALL,{0}\n<size=24>구위 {1}</size>
+MATCH_TXT_PITCH,<size=48>{1}</size>\n<size=36><color=#FFD95A>{0} {2}km</color></size>
+MATCH_TXT_PITCHINFO,{0}\n<size=24><color=#9AA4B8>구종 · 구위</color></size>
+MATCH_TXT_PITCHLAST,{0}\n<size=24><color=#9AA4B8>{2}구째</color> {3} {4}</size>
+PITCH_TXT_ITEM,{0} {1}
+PITCH_TXT_JOIN, · 
+PITCH_RESULT_5,타격
+MATCH_TXT_ENERGY,체력 {0}
+MATCH_TXT_COMPOSURE,멘탈 {0}
+MATCH_BTN_BAT_0,보통\n<size=24>선수 판단</size>
+MATCH_BTN_BAT_1,기다려\n<size=24>볼 고르기</size>
+MATCH_BTN_BAT_2,강공\n<size=24>빠른 승부</size>
+MATCH_BTN_VIEW_1,구장 보기
+MATCH_BTN_VIEW_0,타석 보기
+MATCH_BTN_NEXT,다음 타석
+MATCH_BTN_AUTO,자동 진행
+MATCH_BTN_PAUSE,멈춤
+MATCH_TXT_RESULTRUN,{0} <color=#FFD95A>+{1}</color>
+MATCH_BTN_END,경기 끝까지
+MATCH_TXT_ROLE_0,투수
+MATCH_TXT_ROLE_1,선발
+MATCH_TXT_ROLE_2,중간
+MATCH_TXT_ROLE_3,<size=24>마무리</size>
+MATCH_TXT_ROLEREST,<color=#FF6B6B>등판 뒤 {0}일 휴식</color>
+MATCH_TXT_HITRUN,<size=36><color=#FFD95A>힛앤런</color></size>\n{0}
+PLAY_NAME_19,<color=#FF6B6B>실책</color>
+PLAY_NAME_20,몸에 맞는 공
+PLAY_NAME_21,<color=#7FD1FF>낫아웃 출루</color>
+PLAY_NAME_22,<color=#FF6B6B>견제사</color>
+PLAY_NAME_23,<color=#FF6B6B>보크</color>
+PLAY_NAME_24,야수선택
+PLAY_NAME_25,<color=#FF6B6B>삼중살</color>
+MATCH_TXT_ERROR,<color=#FF6B6B>{0} 실책</color>
+MATCH_TXT_RUNOUT,{0} · <color=#FF6B6B>주루사</color>
+PLAY_NAME_26,<color=#FF6B6B>송구 실책</color>
+PLAY_NAME_27,견제
+MATCH_TXT_THROWERROR,<color=#FF6B6B>{0} 송구 실책</color>
+MATCH_TXT_TAGOUT,{0} · <color=#FF6B6B>홈 태그아웃</color>
+LOBBY_BTN_OPTION,설정
+OPTION_TITLE,설정
+OPTION_TXT_BGM,배경음
+OPTION_TXT_FX,효과음
+OPTION_BTN_DOWN,-
+OPTION_BTN_UP,+
+PLAYER_TXT_SERVICE,FA까지 {0}시즌
+PLAYER_TXT_SERVICEDONE,<color=#FFD95A>FA 자격</color>
+PLAYER_TXT_SERVICEFREE,무소속
+LOBBY_BTN_TRADE,트레이드
+TRADE_TITLE,트레이드
+TRADE_BTN_INFO,선수 정보
+TRADE_BTN_PREV,<
+TRADE_BTN_NEXT,>
+TRADE_BTN_CLEAR,선택 지우기
+TRADE_BTN_OFFER,제안
+TRADE_TAB_USER,내 선수
+TRADE_TAB_OTHER,상대 선수
+TRADE_TXT_TEAM,{0}\n<size=24><color=#9AA4B8>{1}위 · {2}승 {3}패</color></size>
+TRADE_TXT_STATUS,내 팀 자금 {6}억 · 연봉 {0} / {1}억 · 선수 {2} / {5}명\n상대 자금 {7}억 · 연봉 {3} / {1}억 · 선수 {4} / {5}명
+TRADE_TXT_GIVE,<color=#FF6B6B>보내는 선수</color>
+TRADE_TXT_TAKE,<color=#7FD1FF>받는 선수</color>
+TRADE_TXT_PLAYER,{0} {1} <color=#FFD95A>{2}</color>
+TRADE_TXT_NONE,<color=#9AA4B8>없음</color>
+TRADE_TXT_HINT,선수나 현금을 주고받는다 · 마감 {0}일째
+TRADE_TXT_HINTGOOD,<color=#7FD1FF>상대 반응: 받아들일 만하다</color>
+TRADE_TXT_HINTCLOSE,<color=#FFD95A>상대 반응: 조금 모자라다</color>
+TRADE_TXT_HINTBAD,<color=#FF6B6B>상대 반응: 관심 없다</color>
+TRADE_TXT_SEASON,트레이드는 정규 시즌 중에만 할 수 있다
+TRADE_TXT_DEADLINE,트레이드 마감({0}일째)이 지났다
+TRADE_TXT_EMPTY,보낼 것과 받을 것을 하나 이상 고른다
+TRADE_TXT_INJURED,부상 중인 선수는 트레이드할 수 없다
+TRADE_TXT_MAX,한쪽에 {0}명까지 고를 수 있다
+TRADE_TXT_FULL,내 선수단 정원을 넘는다
+TRADE_TXT_CAP,내 팀 연봉 총액 상한을 넘는다
+TRADE_TXT_SHORT,내 팀 타자·투수·포수가 모자라게 된다
+TRADE_TXT_OTHERFULL,상대 선수단 정원을 넘는다
+TRADE_TXT_OTHERCAP,상대 팀 연봉 총액 상한을 넘는다
+TRADE_TXT_OTHERSHORT,상대 팀 타자·투수·포수가 모자라게 된다
+TRADE_TXT_REFUSE,상대가 거절했다. 더 값진 조건을 원한다
+TRADE_TXT_DONE,{0} · 트레이드 성사 · {1}명 보내고 {2}명 받았다
+AGENT_TITLE,{0} FA 시장
+AGENT_BTN_AUTO,추천대로
+AGENT_BTN_SIGN,영입
+AGENT_BTN_KEEP,재계약
+AGENT_BTN_CLOSE,FA 시장 닫기
+AGENT_BTN_CLOSECONFIRM,정말 닫기
+AGENT_BTN_CONFIRM,영입 확정
+AGENT_BTN_CANCEL,취소
+AGENT_BTN_CLAIMPLAYER,선수 + {0}억
+AGENT_BTN_CLAIMMONEY,보상금만 {0}억
+AGENT_TXT_STATUS,자금 {0}억 · 연봉 {1} / {2}억\n선수 {3} / {4}명 · 외부 영입 {5} / {6}명
+AGENT_TXT_GUIDE,FA 신청 선수 {0}명. 선수를 눌러 조건을 본다.\n시장을 닫으면 다른 팀이 움직이고 남은 선수는 원소속 팀에 남는다.
+AGENT_TXT_GRADE,<color=#FFD95A>{0}급</color>
+AGENT_TXT_ITEMKEEP,<color=#7FD1FF>내 선수</color> · 계약금 {0}억
+AGENT_TXT_ITEMCLAIM,{0} · 보상 {1}억 + 선수
+AGENT_TXT_ITEMMONEY,{0} · 보상 {1}억
+AGENT_TXT_TERM,{0} · {1}급 · 원소속 {2}\n보호선수 {3}명 외 1명 + {4}억 또는 보상금만 {5}억
+AGENT_TXT_TERMMONEY,{0} · {1}급 · 원소속 {2}\n보상금 {3}억 · 보상선수 없음
+AGENT_TXT_TERMKEEP,{0} · {1}급 · 내 선수\n계약금 {2}억으로 재계약한다. 그냥 두면 다른 팀이 데려갈 수 있다.
+AGENT_TXT_PROTECT,{0} 영입 · 보호선수 {1} / {2}명
+AGENT_TXT_PROTECTGUIDE,{0}급 보상: 보호선수 {1}명 밖에서 원소속 팀이 한 명을 데려갈 수 있다.\n올해 신인과 FA 영입 선수는 자동으로 보호된다.
+AGENT_TXT_PROTECTED,<color=#7FD1FF>보호</color>
+AGENT_TXT_PROTECTFULL,보호선수는 {0}명까지다. 다른 선수를 먼저 뺀다
+AGENT_TXT_PROTECTSHORT,보호선수를 {0}명 더 고른다
+AGENT_TXT_CLAIM,{0} · {1} 이적 ({2}급)
+AGENT_TXT_CLAIMGUIDE,보상을 고른다. 상대 팀 보호선수 {0}명 밖의 선수 목록이다.\n선수 한 명과 보상금 또는 보상금만 받을 수 있다.
+AGENT_TXT_CLAIMSELECT,데려올 선수를 먼저 고른다
+AGENT_TXT_SELECT,선수를 먼저 고른다
+AGENT_TXT_KEEP,{0} 재계약
+AGENT_TXT_SIGNCLAIM,{0} 영입 · 보상선수 {1} + {2}억
+AGENT_TXT_SIGNMONEY,{0} 영입 · 보상금 {1}억
+AGENT_TXT_MONEY,구단 자금이 모자라다
+AGENT_TXT_LIMIT,외부 FA는 {0}명까지 영입할 수 있다
+NEWS_TXT_AGENT,FA 시장 마감\n<size=24><color=#9AA4B8>신청 {0}명 · 이적 {1}명 · 잔류 {2}명</color></size>
+STANDING_TAB_4,역대
+HISTORY_TXT_EMPTY,아직 끝난 시즌이 없다.\n시즌이 끝나면 우승 팀과 부문별 1위가 여기에 남는다.
+HISTORY_TXT_SUMMARY,{0} · {1}시즌 · 우승 {2}회 · 최고 {3}위
+HISTORY_TXT_CHAMPION,<color=#FFD95A>우승</color> {0}
+HISTORY_TXT_USER,내 팀 {0}위 · {1}승 {2}패 {3}무
+HISTORY_TXT_USERCHAMPION,<color=#FFD95A>내 팀 우승</color> · 정규 {0}위 · {1}승 {2}패 {3}무
+HISTORY_TXT_FIRST,정규 1위 {0} · {1}승 {2}패
+HISTORY_TXT_AWARD,<color=#9AA4B8>{0}</color> {1} {2}
+HISTORY_TXT_AWARDUSER,<color=#9AA4B8>{0}</color> {1} <color=#FFD95A>{2}</color>
+HISTORY_TXT_LINE,{0} · {1} · {2} · {3}
+HISTORY_TXT_NONE,-
+PLAYER_TXT_BATCAREER,통산 {0}경기 {1}타수 · 타율 {2} · {3}안타\n{4}홈런 · {5}타점 · 도루 {6}
+PLAYER_TXT_PITCHCAREER,통산 {0}경기 {1}이닝 · {2}승 {3}패 {4}세\n평균자책 {5} · 탈삼진 {6}
+HISTORY_TXT_PRIZE,<color=#7FD1FF>MVP</color> {0} · <color=#7FD1FF>신인왕</color> {1}
+HISTORY_TXT_PRIZEVALUE,{0} <color=#9AA4B8>{1}</color>
+HISTORY_TXT_NAME,{0}
+HISTORY_TXT_NAMEUSER,<color=#FFD95A>{0}</color>
+HISTORY_TXT_GLOVE,<color=#9AA4B8>{0}</color> {1}
+HISTORY_TXT_GLOVELINE,<color=#7FD1FF>골든글러브</color> {0} · {1} · {2} · {3} · {4}
+HISTORY_TXT_GLOVENEXT,{0} · {1} · {2} · {3} · {4}
+HISTORY_GLOVE_0,투
+HISTORY_GLOVE_1,포
+HISTORY_GLOVE_2,1루
+HISTORY_GLOVE_3,2루
+HISTORY_GLOVE_4,3루
+HISTORY_GLOVE_5,유
+HISTORY_GLOVE_6,외
+HISTORY_GLOVE_7,외
+HISTORY_GLOVE_8,외
+HISTORY_GLOVE_9,지
+PRIZE_TXT_BAT,{0} {1}홈런
+PRIZE_TXT_PITCH,{0}승 {1}
+PRIZE_TXT_SAVE,{0}세 {1}
+PLAYER_TXT_PRIZE,\n<color=#FFD95A>{0}</color>
+PLAYER_TXT_MVP,MVP {0}회
+PLAYER_TXT_ROOKIEPRIZE,신인왕
+PLAYER_TXT_GLOVE,골든글러브 {0}회
+NEWS_TXT_PRIZE,<color=#FFD95A>{0} 시즌 시상</color>\n<size=24><color=#9AA4B8>MVP {1} · 신인왕 {2}</color></size>
+NEWS_TXT_PRIZENAME,{0}({1})
+NEWS_TXT_PRIZEUSER,<color=#FFD95A>우리 팀 수상 {0}명</color>\n<size=24><color=#9AA4B8>{1}</color></size>
+LOBBY_BTN_FINANCE,재정
+LOBBY_TXT_MONEY,자금 {0} · 연봉 {1}억
+FINANCE_TITLE,구단 재정
+FINANCE_TXT_LABEL,자금\n\n<color=#7FD1FF>수입</color>\n<color=#9AA4B8>· 관중\n· 중계·스폰서\n· 성적 배당\n· 보상금·현금\n· 모기업 지원</color>\n\n<color=#FF6B6B>지출</color>\n<color=#9AA4B8>· 연봉\n· FA 보상금·계약금\n· 트레이드 현금</color>
+FINANCE_TXT_VALUE,{0}\n\n<color=#7FD1FF>{1}억</color>\n{3}억\n{4}억\n{5}억\n{6}억\n{7}억\n\n<color=#FF6B6B>{2}억</color>\n{8}억\n{9}억\n{10}억
+FINANCE_TXT_PLUS,<color=#FFD95A>{0}억</color>
+FINANCE_TXT_MINUS,<color=#FF6B6B>{0}억</color>
+FINANCE_TXT_FORECAST,연봉 총액 {0}억 · 시즌 말 예상 자금 {1}
+FINANCE_TXT_NOSEASON,연봉 총액 {0}억 · 시즌 동안 나눠서 나간다
+FINANCE_TXT_GUIDE,연봉은 경기가 있는 날마다 나눠서 나간다\n자금이 마이너스면 영입·재계약과\n연봉이 늘어나는 트레이드를 할 수 없다
+MARKET_TXT_DEBT,자금이 마이너스라 영입할 수 없다
+TRADE_TXT_DEBT,자금이 마이너스라 연봉을 늘릴 수 없다
+TRADE_TXT_OTHERDEBT,상대 팀이 적자라 연봉을 늘릴 수 없다
+TRADE_TXT_MONEY,구단 자금이 모자라다
+TRADE_TXT_OTHERMONEY,상대 팀이 그만한 현금을 내줄 수 없다
+TRADE_TXT_CASHNONE,<color=#9AA4B8>현금 없음</color>
+TRADE_TXT_CASHGIVE,<color=#FF6B6B>현금 {0}억 보냄</color>
+TRADE_TXT_CASHTAKE,<color=#7FD1FF>현금 {0}억 받음</color>
+TRADE_BTN_CASHDOWN,받기
+TRADE_BTN_CASHUP,보내기
+NEWS_TXT_FINANCE,<color=#FFD95A>{0} 시즌 결산</color>\n<size=24><color=#9AA4B8>수입 {1}억 · 지출 {2}억 · 자금 {3}억</color></size>
+NEWS_TXT_FINANCEDEBT,<color=#FF6B6B>{0} 시즌 결산 · 적자</color>\n<size=24><color=#9AA4B8>수입 {1}억 · 지출 {2}억 · 자금 {3}억</color></size>
